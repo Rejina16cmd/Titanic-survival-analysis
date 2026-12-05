@@ -1,26 +1,22 @@
 # Titanic Survival Analysis
+
+**[View the notebook with code, outputs and charts](Copy_of_Titanic_eda.ipynb)**
+
 ## Project Overview
 This project analyzes the Titanic dataset to understand which passengers survived.
 
 ## Dataset
-- Titanic dataset from Kaggle
+- Seaborn's built-in Titanic dataset (891 passengers)
 
 ## What I Did
-- Data Cleaning
+- Data cleaning (filled missing age values with the mean)
 - Exploratory Data Analysis (EDA)
-- Visualizations using Matplotlib & Seaborn
-- Survival rate by Gender, Age, Pclass
+- Survival analysis by gender and passenger class
+- Visualizations using Seaborn
 
 ## Key Findings
-- Female passengers had higher survival rate
-- 1st class passengers had higher survival rate
-- Children had higher survival rate
-
-## Files
-- Copy_of_Titanic-eda.ipynb - Main Analysis Notebook
-- README.md - Project Description
+- Female survival rate was 74%, male 19%
+- Survival rate by class: 1st 63%, 2nd 47%, 3rd 24%
 
 ## Tools Used
-- Python
-- Pandas, Matplotlib, Seaborn
-- Google Colab
+- Python, Pandas, Seaborn, Google Colab
